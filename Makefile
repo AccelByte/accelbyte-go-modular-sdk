@@ -4,7 +4,7 @@
 
 SHELL := /bin/bash
 
-GOLANG_DOCKER_IMAGE := golang:1.23
+GOLANG_DOCKER_IMAGE := golang:1.26
 
 .PHONY: samples
 
@@ -16,7 +16,7 @@ lint:
 	rm -f lint.err
 	find -type f -iname go.mod -not -path "*/.justice-codegen-sdk/*" -not -path "*/.cache/*" -not -path "*/services-api/pkg/service/*/go.mod" -exec dirname {} \; | while read DIRECTORY; do \
 		echo "# $$DIRECTORY"; \
-		docker run -t --rm -u $$(id -u):$$(id -g) -v $$(pwd):/data/ -w /data/ -e GOCACHE=/data/.cache/go-build -e GOLANGCI_LINT_CACHE=/data/.cache/go-lint golangci/golangci-lint:v1.60.3 \
+		docker run -t --rm -u $$(id -u):$$(id -g) -v $$(pwd):/data/ -w /data/ -e GOCACHE=/data/.cache/go-build -e GOLANGCI_LINT_CACHE=/data/.cache/go-lint golangci/golangci-lint:v2.15.0 \
 				sh -c "cd $$DIRECTORY && golangci-lint -v --timeout 20m --max-same-issues 0 --max-issues-per-linter 0 --color never run || (touch /data/lint.err && echo Lint Issue: $$DIRECTORY)"; \
 	done
 	[ ! -f lint.err ] || (rm lint.err && exit 1)

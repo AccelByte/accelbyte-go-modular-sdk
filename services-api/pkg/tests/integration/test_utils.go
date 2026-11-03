@@ -39,11 +39,11 @@ func LoginUser(t *testing.T) *iam.OAuth20Service {
 	if err != nil {
 		t.Fatal(fmt.Errorf("login failed: %w", err))
 	} else if accessToken == nil { //lint:ignore SA5011 possible nil pointer dereference
-		t.Fatal(fmt.Errorf("empty access token: %w", err))
+		t.Fatal("empty access token")
 	} else {
 		errStore := oAuth20Service.Session.TokenRepository.Store(*accessToken.Data)
 		if errStore != nil {
-			t.Fatal(fmt.Errorf("store token failed: %w", err))
+			t.Fatal(fmt.Errorf("store token failed: %w", errStore))
 		}
 	}
 

@@ -45,7 +45,7 @@ operation docs and migration guides.
 
 ## Build, lint, test
 
-Targets in the `Makefile` run inside **Docker** (golang:1.23, golangci-lint v1.60.3) and most
+Targets in the `Makefile` run inside **Docker** (golang:1.26, golangci-lint v2.15.0) and most
 require external paths/credentials passed as env vars:
 
 ```bash
