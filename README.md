@@ -1,8 +1,17 @@
 # AccelByte Modular Go SDK
 
+> [!IMPORTANT]
+> **This repository is scheduled to be archived.**
+>
+> The AccelByte Go SDK is being consolidated into a single, centralized repository: [AccelByte/accelbyte-go-sdk](https://github.com/AccelByte/accelbyte-go-sdk). The modular SDK there starts at version **v2.0.0**, and all future development and releases will happen in that repository.
+>
+> If your project depends on this SDK, please plan to migrate to [accelbyte-go-sdk](https://github.com/AccelByte/accelbyte-go-sdk). A migration guide will be published soon and linked here.
+>
+> After archival, this repository will become read-only and will no longer receive updates, fixes, or new AGS releases.
+
 A software development kit (SDK) for interacting with AccelByte Gaming Services (AGS) written in Go.
 
-This is the **modular** AccelByte Go SDK ([accelbyte-go-modular-sdk](https://github.com/AccelByte/accelbyte-go-modular-sdk)), the successor to the legacy [accelbyte-go-sdk](https://github.com/AccelByte/accelbyte-go-sdk) (monolithic SDK).
+This is the **modular** AccelByte Go SDK ([accelbyte-go-modular-sdk](https://github.com/AccelByte/accelbyte-go-modular-sdk)), the successor to the legacy monolithic SDK, which is now being replaced by the centralized [accelbyte-go-sdk](https://github.com/AccelByte/accelbyte-go-sdk).
 
 Key advantages over the monolithic SDK:
 
