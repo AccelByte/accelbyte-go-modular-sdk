@@ -5,7 +5,7 @@
 >
 > The AccelByte Go SDK is being consolidated into a single, centralized repository: [AccelByte/accelbyte-go-sdk](https://github.com/AccelByte/accelbyte-go-sdk). The modular SDK there starts at version **v2.0.0**, and all future development and releases will happen in that repository.
 >
-> If your project depends on this SDK, please plan to migrate to [accelbyte-go-sdk](https://github.com/AccelByte/accelbyte-go-sdk). A migration guide will be published soon and linked here.
+> If your project depends on this SDK, please plan to migrate to [accelbyte-go-sdk](https://github.com/AccelByte/accelbyte-go-sdk). Follow the [migration guide](https://docs.accelbyte.io/gaming-services/modules/foundations/extend/sdk-and-tools/extend-sdk/migration-guide-for-go-sdk-v2/) to move your project.
 >
 > After archival, this repository will become read-only and will no longer receive updates, fixes, or new AGS releases.
 
